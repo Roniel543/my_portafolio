@@ -78,7 +78,7 @@ export function Projects() {
       image: 'bg-gradient-to-br from-primary/10 via-transparent to-secondary/10',
       logoSrc: '/logo_fabriconstruc.svg',
       icon: 'Store',
-      demoUrl: 'https://solind.pe',
+      demoUrl: 'https://www.fabriconstruc.com',
       repoUrl: 'https://github.com/Roniel543/solind',
       featured: false,
     },
