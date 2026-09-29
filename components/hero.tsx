@@ -59,6 +59,7 @@ export function Hero() {
                   Descargar CV
                 </Button>
               </a>
+
             </div>
           </div>
 
@@ -75,6 +76,7 @@ export function Hero() {
             </div>
           </div>
         </div>
+
       </div>
     </section>
   );
