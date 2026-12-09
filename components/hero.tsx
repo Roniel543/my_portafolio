@@ -25,7 +25,7 @@ export function Hero() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.08] tracking-tight text-balance">
-              Construyo plataformas web escalables y seguras listas para operar en producción..
+              Construyo plataformas web escalables y seguras listas para operar en producción.
             </h1>
 
             <p className="text-lg text-muted-foreground max-w-xl leading-relaxed">
