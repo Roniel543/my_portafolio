@@ -3,7 +3,7 @@
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { Github, Mail, Send } from 'lucide-react';
+import { Github, Linkedin, Mail, Send } from 'lucide-react';
 import { useState } from 'react';
 
 const FORMSPREE_ENDPOINT = process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT || '';
@@ -66,7 +66,13 @@ export function Contact() {
       icon: Github,
       label: 'GitHub',
       href: 'https://github.com/Roniel543',
-      value: 'Mi perfil',
+      value: 'github.com/Roniel543',
+    },
+    {
+      icon: Linkedin,
+      label: 'LinkedIn',
+      href: 'https://www.linkedin.com/in/ronielfsc',
+      value: 'linkedin.com/in/ronielfsc',
     },
   ];
 

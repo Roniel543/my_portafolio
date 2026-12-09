@@ -39,7 +39,7 @@ export function SecurityLabs() {
             Laboratorios de <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">seguridad</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mb-4">
-            Estoy <strong className="text-foreground">empezando</strong> en ciberseguridad: por ahora fundamentos (Linux, redes, seguridad web) y entornos de práctica. Aún no he resuelto máquinas en HackTheBox o TryHackMe; es la siguiente fase cuando tenga la base lista.
+            Práctica de <strong className="text-foreground">AppSec</strong>: Linux, redes, seguridad web y entornos aislados con Docker.
           </p>
           <div className="h-1 w-20 bg-gradient-to-r from-primary to-secondary rounded-full" />
         </div>

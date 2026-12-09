@@ -1,7 +1,7 @@
 'use client';
 
 import { Button } from '@/components/ui/button';
-import { Github, Menu, X } from 'lucide-react';
+import { FileDown, Github, Linkedin, Menu, X } from 'lucide-react';
 import { useState } from 'react';
 
 export function Navbar() {
@@ -51,21 +51,38 @@ export function Navbar() {
           </div>
 
           <div className="flex items-center gap-4">
-            <a
-              href="https://github.com/Roniel543"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hidden sm:flex"
-            >
-              <Button
-                variant="outline"
-                size="sm"
-                className="border-primary/50 hover:border-primary hover:bg-primary hover:text-primary-foreground font-semibold rounded-lg"
-              >
-                <Github className="w-4 h-4 mr-2" />
-                GitHub
-              </Button>
-            </a>
+            <div className="hidden sm:flex items-center gap-2">
+              <a href="https://github.com/Roniel543" target="_blank" rel="noopener noreferrer">
+                <Button
+                  variant="outline"
+                  size="sm"
+                  className="border-primary/50 hover:border-primary hover:bg-primary hover:text-primary-foreground font-semibold rounded-lg"
+                >
+                  <Github className="w-4 h-4 mr-2" />
+                  GitHub
+                </Button>
+              </a>
+              <a href="https://www.linkedin.com/in/ronielfsc" target="_blank" rel="noopener noreferrer">
+                <Button
+                  variant="outline"
+                  size="sm"
+                  className="border-border hover:border-primary hover:bg-primary/10 font-semibold rounded-lg"
+                >
+                  <Linkedin className="w-4 h-4 mr-2" />
+                  LinkedIn
+                </Button>
+              </a>
+              <a href="/Roniel_Chambilla_CV_ES_2026.pdf" download>
+                <Button
+                  variant="outline"
+                  size="sm"
+                  className="border-border hover:border-primary hover:bg-primary/10 font-semibold rounded-lg"
+                >
+                  <FileDown className="w-4 h-4 mr-2" />
+                  CV
+                </Button>
+              </a>
+            </div>
 
             <button
               onClick={() => setIsOpen(!isOpen)}
@@ -89,6 +106,29 @@ export function Navbar() {
                 {link.name}
               </button>
             ))}
+            <a
+              href="https://github.com/Roniel543"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block py-3 text-sm font-semibold text-foreground hover:text-primary"
+            >
+              GitHub
+            </a>
+            <a
+              href="https://www.linkedin.com/in/ronielfsc"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block py-3 text-sm font-semibold text-foreground hover:text-primary"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="/Roniel_Chambilla_CV_ES_2026.pdf"
+              download
+              className="block py-3 text-sm font-semibold text-foreground hover:text-primary"
+            >
+              Descargar CV
+            </a>
           </div>
         </div>
       )}

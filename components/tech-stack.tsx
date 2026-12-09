@@ -5,19 +5,19 @@ import { Card } from '@/components/ui/card';
 const categories = [
   {
     title: 'Lenguajes',
-    items: ['TypeScript', 'Python', 'JavaScript', 'HTML', 'CSS'],
+    items: ['TypeScript', 'Python', 'PHP', 'JavaScript', 'HTML', 'CSS'],
   },
   {
     title: 'Frameworks',
-    items: ['Django', 'Flask', 'Node.js', 'Next.js', 'Astro'],
+    items: ['Django', 'FastAPI', 'Laravel', 'Next.js', 'React', 'Node.js'],
   },
   {
     title: 'Bases de datos',
-    items: ['PostgreSQL', 'MySQL'],
+    items: ['PostgreSQL', 'MySQL', 'Redis'],
   },
   {
     title: 'Herramientas y entorno',
-    items: ['Docker', 'Git', 'Git Bash', 'Linux'],
+    items: ['Docker', 'Celery', 'Linux', 'Git', 'AppSec / OWASP'],
   },
   {
     title: 'Diseño',
@@ -34,7 +34,7 @@ export function TechStack() {
             Tech <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Stack</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mb-4">
-            Lenguajes, frameworks y herramientas con los que trabajo. En programación: backend (Django, Flask, Node), frontend (Next.js, Astro) y bases de datos. En entorno y seguridad: Git, Git Bash, Linux y sistemas.
+            Python, Django, FastAPI, Next.js, React, TypeScript, PHP, Laravel, PostgreSQL, MySQL, Redis, Celery, Docker, Linux y AppSec / OWASP.
           </p>
           <div className="h-1 w-20 bg-gradient-to-r from-primary to-secondary rounded-full" />
         </div>

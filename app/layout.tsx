@@ -7,8 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Roniel Chambilla | En transición a Ciberseguridad',
-  description: 'Roniel Fernando Chambilla Del Carpio. Desarrollador full-stack en transición a ciberseguridad. Base sólida en web, aprendiendo seguridad de forma autodidacta.',
+  title: 'Roniel Chambilla | Desarrollador de Software Full Stack',
+  description: 'Roniel Fernando Chambilla Del Carpio. Desarrollador de software full stack. Construye y asegura aplicaciones web en producción con Python, Next.js, Laravel, PostgreSQL y Docker.',
   generator: 'ch_',
   icons: {
     icon: [

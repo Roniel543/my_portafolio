@@ -8,20 +8,20 @@ interface SkillCategory {
 export function Skills() {
   const skillCategories: SkillCategory[] = [
     {
-      title: 'Seguridad (en aprendizaje)',
-      skills: ['Linux', 'Bash', 'Parrot OS', 'Laboratorios virtuales', 'Redes', 'OWASP'],
+      title: 'AppSec',
+      skills: ['AppSec / OWASP', 'JWT', 'CSRF', 'SSRF', 'Linux'],
     },
     {
       title: 'Frontend',
-      skills: ['HTML', 'CSS', 'Tailwind', 'Next.js'],
+      skills: ['HTML', 'CSS', 'Tailwind', 'React', 'Next.js', 'TypeScript'],
     },
     {
       title: 'Backend',
-      skills: ['Node.js', 'PHP', 'Django', 'REST APIs'],
+      skills: ['Python', 'Django', 'FastAPI', 'PHP', 'Laravel', 'Celery'],
     },
     {
       title: 'Bases de datos',
-      skills: ['MySQL', 'PostgreSQL'],
+      skills: ['PostgreSQL', 'MySQL', 'Redis'],
     },
     {
       title: 'Web3',
@@ -29,7 +29,7 @@ export function Skills() {
     },
     {
       title: 'DevOps / Cloud',
-      skills: ['Docker', 'Azure', 'Vercel', 'Render', 'Hostinger'],
+      skills: ['Docker', 'Linux', 'Azure', 'Vercel', 'Render'],
     },
     {
       title: 'Diseño',
@@ -49,7 +49,7 @@ export function Skills() {
             Habilidades
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl">
-            Mi base es el <strong className="text-foreground">desarrollo web</strong>; me estoy formando en <strong className="text-primary">ciberseguridad</strong>. Aquí, todo lo que uso y aprendo.
+            Stack con el que diseño, despliego y aseguro aplicaciones: Python, Django, Next.js, Laravel, PostgreSQL, Docker y AppSec.
           </p>
         </div>
 
@@ -58,7 +58,7 @@ export function Skills() {
             <div
               key={category.title}
               className={`rounded-xl border bg-card p-6 hover:shadow-lg transition-all duration-300 group ${
-                category.title.startsWith('Seguridad')
+                category.title.startsWith('AppSec')
                   ? 'border-primary/40 bg-primary/5 hover:border-primary/60'
                   : 'border-border hover:border-primary/50 hover:shadow-primary/5'
               }`}

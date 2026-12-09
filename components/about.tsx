@@ -4,18 +4,12 @@ import Image from 'next/image';
 
 const NAME = 'Roniel Fernando Chambilla Del Carpio';
 
-// Contadores reales: proyectos (3 en producción + 4 académicos), tecnologías usadas
-const STATS = {
-  projects: 7,
-  technologies: 30,
-};
+const STATS = [
+  { value: '6+', label: 'Sistemas en Producción' },
+  { value: '1.er', label: 'Puesto (3 Años)' },
+];
 
 export function About() {
-  const stats = [
-    { label: 'Proyectos web realizados', value: `${STATS.projects}` },
-    { label: 'Tecnologías (base dev)', value: `${STATS.technologies}+` },
-  ];
-
   return (
     <section id="about" className="py-20 lg:py-28 bg-background">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -30,7 +24,7 @@ export function About() {
           <div className="flex flex-col items-center justify-center">
             <div className="relative w-full max-w-sm aspect-square rounded-2xl border border-border/50 shadow-xl overflow-hidden bg-card p-[2px] bg-gradient-to-br from-orange-500 to-red-700">
               <Image
-                src="/photo_r2.png"
+                src="/photo.png"
                 alt={NAME}
                 fill
                 className="object-cover object-top"
@@ -42,19 +36,19 @@ export function About() {
 
           <div className="flex flex-col justify-center space-y-6">
             <p className="text-lg text-foreground leading-relaxed text-pretty">
-              Soy <strong>desarrollador full-stack</strong> y durante años he construido aplicaciones web: frontend, backend, APIs, bases de datos. Esa base me dio soltura con redes, servidores, Linux y cómo se rompen (o se protegen) las cosas en la web.
+              Soy <strong>desarrollador de software full stack</strong>, titulado con <strong>Excelencia Académica</strong>: 1.er puesto durante los 3 años de carrera en el IEST La Recoleta, Arequipa.
             </p>
 
             <p className="text-lg text-foreground leading-relaxed text-pretty">
-              Ahora <strong>quiero dedicarme a la ciberseguridad</strong>. Ya no me apasiona tanto solo desarrollar productos; me apasiona entender ataques, defensas y trabajar en seguridad. Me estoy formando de forma <strong>autodidacta</strong>: laboratorios, prácticas en entornos controlados y recursos abiertos.
+              Diseño, despliego y mantengo sistemas en producción: gestión académica institucional, plataformas educativas en la nube y sitios comerciales con pasarelas de pago.
             </p>
 
             <p className="text-lg text-foreground leading-relaxed text-pretty">
-              Lo que aporto: experiencia real en desarrollo (auth, APIs, Docker, Linux), capacidad de leer código y entender arquitecturas, y ganas de especializarme en seguridad. Busco oportunidades para entrar al sector y seguir aprendiendo.
+              Formación práctica en <strong>Linux</strong>, <strong>Docker</strong> y <strong>seguridad de aplicaciones (AppSec)</strong>: JWT, protección CSRF/SSRF, análisis de tráfico y mitigación OWASP, integrada desde el diseño.
             </p>
 
             <div className="grid grid-cols-2 gap-4 pt-6">
-              {stats.map((stat) => (
+              {STATS.map((stat) => (
                 <div key={stat.label} className="rounded-xl border border-border bg-card/50 p-4 text-center shadow-sm hover:shadow-md hover:border-primary/30 transition-all">
                   <p className="text-2xl sm:text-3xl font-bold text-primary">{stat.value}</p>
                   <p className="text-sm text-muted-foreground mt-1">{stat.label}</p>
